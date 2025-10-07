@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Proyecto10_DUAL" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:windowBackground">#F0F1F5</item>
+        <item name="android:editTextBackground">@color/white</item>
+    </style>
+
+    <style name="Theme.Proyecto10_DUAL" parent="Base.Theme.Proyecto10_DUAL" />
+</resources>

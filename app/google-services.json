@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456604953034",
+    "project_id": "firefotos-2fcb8",
+    "storage_bucket": "firefotos-2fcb8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456604953034:android:5f832c625b78670b720733",
+        "android_client_info": {
+          "package_name": "dam.moviles.proyecto10_dual"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpVEkau2mbCqhkSOqqUDrkZxk8J-rUenY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,54 @@
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     xmlns:tools="http://schemas.android.com/tools"
+     android:layout_width="match_parent" android:layout_height="match_parent"
+     android:orientation="vertical" android:padding="16dp">
+     <TextView
+     android:layout_width="match_parent" android:layout_height="wrap_content"
+     android:text="Nuevo usuario" android:textAlignment="center"
+     android:textSize="20sp" android:textStyle="bold" />
+     <TableLayout
+     android:layout_width="match_parent" android:layout_marginTop="24dp"
+     android:layout_height="wrap_content" android:stretchColumns="1">
+     <TableRow>
+ <TextView
+ android:text="Correo electronico"/>
+ <EditText
+ android:id="@+id/txtUsuario"/>
+ </TableRow>
+     <TableRow android:layout_marginTop="8dp">
+ <TextView
+ android:layout_marginRight="8dp"
+ android:text="Contraseña"/>
+ <EditText
+ android:inputType="textPassword"
+ android:id="@+id/txtClave"/>
+ </TableRow>
+     <TableRow android:layout_marginTop="8dp">
+ <TextView
+ android:text="Nombre completo"/>
+ <EditText
+ android:id="@+id/txtNombreCompleto"/>
+ </TableRow>
+     <TableRow android:layout_marginTop="8dp">
+<TextView
+ android:layout_marginRight="8dp"
+ android:text="Dirección"/>
+ <EditText
+ android:id="@+id/txtDireccion"/>
+ </TableRow>
+     <TableRow android:layout_marginTop="8dp">
+ <TextView
+android:text="Ciudad"
+ android:layout_marginRight="8dp" />
+ <EditText
+ android:id="@+id/txtCiudad"/>
+ </TableRow>
+    </TableLayout>
+     <Button
+     android:layout_height="wrap_content" android:layout_width="wrap_content"
+     android:text="Alta usuario" app:cornerRadius="0dp"
+     android:layout_marginTop="16dp" android:layout_gravity="right"
+     android:id="@+id/btnNuevoUsuario"/>
+     </LinearLayout>

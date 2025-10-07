@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:orientation="vertical"
+     android:padding="16dp">
+     <TextView
+     android:id="@+id/textView2"
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:text="Usuario creado correctamente"
+     android:textAlignment="center"
+     android:textSize="20sp"
+     android:textStyle="bold" />
+     <TextView
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:layout_marginTop="24dp"
+     android:text="Se ha enviado un correo de confirmación a su dirección de correo"/>
+     <Button
+     android:id="@+id/btnAtras"
+     app:cornerRadius="0dp"
+     android:layout_width="wrap_content"
+     android:layout_height="wrap_content"
+     android:text="Atrás"
+     android:layout_gravity="right"
+     android:layout_marginRight="16dp"
+     android:layout_marginTop="24dp"/>
+     </LinearLayout>
